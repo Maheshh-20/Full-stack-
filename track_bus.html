@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Track Bus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="track_bus-page">
+
+    <div class="track-bus-container">
+        <h2>Track Your Bus</h2>
+
+        <div class="input-box">
+            <label for="from_location">From Location:</label>
+            <input type="text" id="from_location" name="from_location" required>
+        </div>
+
+        <div class="input-box">
+            <label for="to_location">To Location:</label>
+            <input type="text" id="to_location" name="to_location" required>
+        </div>
+
+        <button type="submit" onclick="trackBus()">Track Now</button>
+
+        <div id="tracking-results">
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

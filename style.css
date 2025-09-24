@@ -1,0 +1,223 @@
+body { 
+    font-family: sans-serif; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    min-height: 100vh; 
+    background-color: #f0f0f0; /* Light gray background for better contrast */ 
+    background-image: url('bus-image.jpg');
+    background-size: cover; 
+    background-position: center center; 
+    background-repeat: no-repeat; 
+} 
+
+.container { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); 
+    grid-gap: 20px; 
+    background-color: rgba(255, 255, 255, 0.8); 
+    padding: 20px; 
+    border-radius: 5px; 
+} 
+
+.container ul { 
+    list-style: none; 
+    padding: 0; 
+} 
+
+.container ul li { 
+    text-align: center; 
+    padding: 15px; 
+    border: 1px solid #ccc; 
+    border-radius: 5px; 
+    background-color: #fff; 
+} 
+
+.top-right { 
+    grid-column: 2; /* Place "Services" in the second column */ 
+    grid-row: 1; /* Place "Services" in the first row */ 
+} 
+
+.center { 
+    grid-column: 1 / span 2; /* Span two columns for "Bus Schedules" */ 
+    grid-row: 2; /* Place "Bus Schedules" in the second row */ 
+} 
+
+.bottom-left { 
+    grid-column: 1; /* Place "Details" in the first column */ 
+    grid-row: 3; /* Place "Details" in the third row */ 
+} 
+
+.bottom-right { 
+    grid-column: 2; /* Place "Contact" in the second column */ 
+    grid-row: 3; /* Place "Details" in the third row */ 
+} 
+
+.container ul li a { 
+    text-decoration: none; 
+    color: #333; 
+} 
+
+.container ul li a:hover { 
+    background-color: #f0f0f0; 
+} 
+
+/* Styles for transport_details.html */ 
+body.transport-details-page { 
+    background-color: #000;
+    background-image: url('bus-network.jpg'); 
+    background-size: cover; 
+    background-position: center center; 
+    background-repeat: no-repeat; 
+
+}
+
+
+/* ... (Your existing CSS code) ... */
+
+/* Styles for track_bus.html */
+body.track_bus-page {
+    background-color: #f0f0f0; /* Light gray background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.track-bus-container {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px; 
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); 
+    text-align: center;
+    width: 400px; 
+}
+
+.input-box {
+    background-color: #f9f9f9; /* Light gray background for input boxes */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.input-box label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 10px;
+    border: none; /* Remove default input border */
+    border-radius: 3px; 
+    box-sizing: border-box;
+}
+
+button {
+    padding: 12px 25px;
+    background-color: #4CAF50; /* Green */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* ... (Rest of your CSS code) ... */
+
+
+
+body.contact-page {
+    background-color: #f5f5f5; /* Light gray background */
+    background-image: url('contact.jpg'); /* Replace with your contact background image */
+    background-size: cover; 
+    background-position: center center; 
+    background-repeat: no-repeat; 
+
+    /* ... (Your existing CSS code) ... */
+
+.contact-info {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+/* ... (Your existing CSS code) ... */
+
+.contact-info {
+    display: flex; 
+    justify-content: space-between; 
+}
+
+.info-box {
+    flex: 1; /* Make each box occupy equal width */
+    margin: 10px; 
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    background-color: #f5f5f5;
+    text-align: center; /* Center text within each box */
+}
+body.services-page {
+    background-color: #e6f5ff; /* Light blue background */
+    background-image: url('service.jpg'); /* Replace with your services background image */
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+  
+    .service-boxes {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+  
+    .service-box {
+      width: 45%;
+      margin-bottom: 30px;
+      padding: 20px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+  
+    .service-box img {
+      width: 50px;
+      height: 50px;
+      margin-bottom: 15px;
+    }
+  }
+  
+  /* Contact Page Styles */
+  
+  body.contact-page {
+    background-color: #f5f5f5; /* Light gray background */
+    background-image: url('contact.jpg'); /* Replace with your contact background image */
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+  }
+  
+  .contact-info {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  
+  .info-box {
+    flex: 1; /* Make each box occupy equal width */
+    margin: 10px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    background-color: #f5f5f5;
+    text-align: center;
+  }
+ 
+
+
+/* ... (Rest of your CSS code) ... */
+}
